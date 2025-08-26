@@ -1,9 +1,10 @@
 # Credentials and secrets
-client_secret.json
-serviceAccount.json
-*.pem
-*.key
-.env
+creds/*.json
+creds/serviceAccountKey.json
+creds/serviceAccount.json
+creds/client_secret.json
+creds/credentials.json
+creds/token.json
 
 # Node.js
 node_modules/
@@ -25,9 +26,3 @@ out/
 # Logs
 logs/
 *.log
-
-# Runtime data
-pids/
-*.pid
-*.seed
-*.pid.lock
