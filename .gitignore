@@ -1,10 +1,9 @@
 # Credentials and secrets
-creds/*.json
-creds/serviceAccountKey.json
-creds/serviceAccount.json
-creds/client_secret.json
-creds/credentials.json
-creds/token.json
+creds/
+serviceAccountKey.json
+*.json
+!package.json
+!package-lock.json
 
 # Node.js
 node_modules/
